@@ -1,5 +1,10 @@
 {
   "dependencies": {
+    "@tanstack/react-router": "^1.171.0",
+    "@tanstack/react-router-devtools": "^1.167.5",
     "json-server": "^1.0.0-beta.15"
+  },
+  "devDependencies": {
+    "@tanstack/router-plugin": "^1.170.1"
   }
 }
