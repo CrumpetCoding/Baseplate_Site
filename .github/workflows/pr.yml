@@ -22,11 +22,11 @@ jobs:
           runtime: node@${{ matrix.node-version }}
           cache: true
 
-        name: Install dependencies
+      - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-        name: Run linter check
+      - name: Run linter check
         run: pnpm run lint:check
 
-        name: Run production build
+      - name: Run production build
         run: pnpm run build
